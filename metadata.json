@@ -1,0 +1,6 @@
+{
+  "name": "Atmosphere Client",
+  "description": "A formal frontend application providing ambient animations upon user interaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
